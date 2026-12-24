@@ -1,16 +1,9 @@
-<!--
-  Tokyo Night palette
-  bg #1a1b26 · fg #c0caf5 · blue #7aa2f7 · purple #bb9af7
-  green #9ece6a · cyan #7dcfff · yellow #e0af68 · red #f7768e · comment #565f89
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:1a1b26,50:7aa2f7,100:bb9af7&section=header&text=tomato-ckm&fontColor=c0caf5&fontSize=44&fontAlignY=40" width="100%" />
+### `tomato-ckm`
+Aspiring Software Engineer · Distributed Systems & DevOps
 
-<a href="https://tomatodev.me">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&height=30&lines=%24+whoami+%E2%86%92+Aspiring+Software+Engineer;Distributed+Systems+%7C+NestJS+%2B+Go;Arch+Linux+%2B+Docker+%2B+Tailscale;Building+%E2%86%92+tomatodev.me" alt="typing" />
-</a>
+[tomatodev.me](https://tomatodev.me) · [Email](mailto:at2356116@gmail.com) · [GitHub](https://github.com/kan-ckm)
 
 </div>
 
@@ -18,49 +11,36 @@
 
 <table>
 <tr>
-<td width="280" align="center">
+<td width="240" align="center">
 
-<img src="./assets/anime.gif" width="260" alt="anime" />
+<img src="./assets/anime.gif" width="220" alt="anime" />
 
 </td>
 <td>
 
-```bash
+```text
 tomato@arch:~$ neofetch
 
-  tomato-ckm@arch
-  ────────────────────────────
   Name     Tomato
   Role     Aspiring Software Engineer
   Edu      CNTT @ UTH (2026 → now)
   OS       Arch Linux
-  Pkg      pnpm
-  Net      Tailscale
-  Infra    Docker · Nginx · Grafana
-  Web      https://tomatodev.me
-  Goal     Distributed systems · DevOps
+  Infra    Docker · Nginx · Tailscale · Grafana
+  Focus    Distributed Systems · DevOps
+  Web      tomatodev.me
 ```
 
 </td>
 </tr>
 </table>
 
-<br>
+### About
+- Đang xây **Tomato Cinema** — microservices đa ngôn ngữ (NestJS + Go) với gRPC, RabbitMQ và full observability.
+- Có portfolio cá nhân tại **[tomatodev.me](https://tomatodev.me)** (Next.js + Three.js).
+- Dùng Arch Linux, tự host dịch vụ bằng Docker và nối các máy qua Tailscale.
+- Hướng phát triển: đào sâu **Kubernetes** và **CI/CD**.
 
-```bash
-tomato@arch:~$ cat about.md
-```
-
-- 🍅 Đang xây **Tomato Cinema** — microservices đa ngôn ngữ (NestJS + Go) với gRPC, RabbitMQ và full observability
-- 🌌 Có một "không gian riêng" tại **[tomatodev.me](https://tomatodev.me)** — portfolio Next.js + Three.js
-- 🐧 Dùng Arch (btw), tự host mọi thứ bằng Docker, nối các máy qua Tailscale
-- 🎯 Mục tiêu: Kỹ sư Phần mềm chuyên nghiệp, đào sâu Kubernetes và CI/CD
-<br>
-
-```bash
-tomato@arch:~$ tree ~/stack
-```
-
+### Stack
 ```text
 ~/stack
 ├── lang      TypeScript · JavaScript · Go · SQL
@@ -71,45 +51,14 @@ tomato@arch:~$ tree ~/stack
 └── tools     Linux · Git · Tailscale
 ```
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,go,nodejs,nestjs,react,nextjs,tailwind,vite&theme=dark" alt="stack-1" /><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,rabbitmq,docker,nginx,grafana,prometheus,linux,arch,git&theme=dark" alt="stack-2" />
-</p>
-
-<br>
-
-```bash
-tomato@arch:~$ git log --oneline --graph --all
-```
-
+### Projects
 ```text
-* a3f9c21 (HEAD -> main) tomato_cinema   NestJS 11 + Go 1.24 · gRPC · RabbitMQ · OTel · Nginx   [07/2026 → now]
-* 7be04d8 tomato_Commerce   React 18 · Express · MongoDB · Stripe · Aggregation Pipelines        [03/2024 → 07/2024]
+* a3f9c21 (HEAD -> main) tomato_cinema    NestJS 11 + Go 1.24 · gRPC · RabbitMQ · OTel · Nginx  [07/2026 → now]
+* 7be04d8                tomato_Commerce  React 18 · Express · MongoDB · Stripe · Aggregation    [03/2024 → 07/2024]
 ```
-
-```bash
-tomato@arch:~$ ./snake --eat contributions
-```
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kan-ckm/kan-ckm/output/snake.svg" alt="🐍 Snake eating my contributions" width="100%" />
-</p>
 
 <br>
 
-```bash
-tomato@arch:~$ ssh tomatodev.me
-```
-
 <p align="center">
-  <a href="https://tomatodev.me"><img src="https://img.shields.io/badge/web-tomatodev.me-7aa2f7?style=for-the-badge&labelColor=1a1b26" alt="web" /></a>
-  <a href="mailto:at2356116@gmail.com"><img src="https://img.shields.io/badge/mail-at2356116%40gmail.com-bb9af7?style=for-the-badge&labelColor=1a1b26" alt="mail" /></a>
-  <a href="https://github.com/kan-ckm"><img src="https://img.shields.io/badge/github-kan--ckm-9ece6a?style=for-the-badge&labelColor=1a1b26" alt="github" /></a>
+  <img src="https://raw.githubusercontent.com/kan-ckm/kan-ckm/output/snake.svg" alt="Contribution snake" width="100%" />
 </p>
-
-```bash
-tomato@arch:~$ exit
-logout
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:bb9af7,50:7aa2f7,100:1a1b26&section=footer" width="100%" />
