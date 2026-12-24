@@ -13,7 +13,7 @@ Aspiring Software Engineer · Distributed Systems & DevOps
 <tr>
 <td width="240" align="center">
 
-<img src="./assets/anime.gif" width="220" alt="anime" />
+<img src="./assets/alice-lidell-alice-in-wonderland.gif" width="220" alt="anime" />
 
 </td>
 <td>
