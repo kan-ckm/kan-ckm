@@ -23,7 +23,6 @@ tomato@arch:~$ neofetch
 
   Name     Tomato
   Role     Aspiring Software Engineer
-  Edu      CNTT @ UTH (2026 → now)
   OS       Arch Linux
   Infra    Docker · Nginx · Tailscale · Grafana
   Focus    Distributed Systems · DevOps
